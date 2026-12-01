@@ -75,6 +75,22 @@ describe("origin transport", () => {
     );
   });
 
+  it("counts a link made since the last refresh (Termix#1946)", async () => {
+    let links: SyncLinkInfo[] = [];
+    let clock = 0;
+    const transport = createOriginTransport({
+      links: async () => links,
+      defaultRemote: () => true,
+      now: () => clock,
+    });
+    await transport.refresh();
+    links = [link()];
+    // Asked again too soon after a refresh: no reload yet.
+    expect(await transport.claims(4, host)).toBe(false);
+    clock = 6_000;
+    expect(await transport.claims(4, host)).toBe(true);
+  });
+
   it("skips links that have no session", async () => {
     const transport = createOriginTransport({
       links: async () => [link({ sessionToken: null })],
