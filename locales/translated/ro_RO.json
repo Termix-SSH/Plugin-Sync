@@ -142,7 +142,13 @@
       "noCert": "Niciun fișier ales",
       "certPassphrase": "Frază de acces",
       "allowInvalidCertificate": "Încrede un certificat semnat de sine",
-      "allowInvalidCertificateHint": "Doar pentru propriul server, atunci când certificatul său nu provine de la o autoritate cunoscută."
+      "allowInvalidCertificateHint": "Doar pentru propriul server, atunci când certificatul său nu provine de la o autoritate cunoscută.",
+      "signIn": "Autentificare în proxy-ul de autentificare",
+      "signInHint": "Pentru un proxy de autentificare precum Authelia sau Authentik. Deschide pagina de autentificare și păstrează cookie-ul său ca antet.",
+      "signInTitle": "Autentificare în proxy-ul tău de autentificare",
+      "signedIn": "Autentificat în proxy-ul de autentificare",
+      "signInNoCookie": "Serverul a răspuns fără o autentificare prin proxy, deci nu a existat nimic de păstrat",
+      "signInFailed": "Nu s-a putut autentifica în proxy-ul de autentificare"
     },
     "minutesAgo_one": "acum {{count}} minut",
     "minutesAgo_few": "acum {{count}} minute",
@@ -160,7 +166,7 @@
       "tlsUntrusted": "Certificatul serverului nu este de încredere. Dacă acesta este serverul dvs. cu un certificat semnat de sine, activați opțiunea de mai jos.",
       "basicAuthRequired": "Un element din fața serverului solicită un nume de utilizator și o parolă. Introduceți-le mai jos.",
       "clientCertInvalid": "Certificatul clientului sau fraza sa de parolă nu este validă, sau serverul nu l-a acceptat.",
-      "proxyLogin": "O pagină de autentificare sau un proxy a răspuns în loc de Termix. Adăugați anteturile necesare mai jos sau verificați adresa.",
+      "proxyLogin": "O pagină de autentificare sau un proxy a răspuns în loc de Termix. Autentifică-te în acesta mai jos sau adaugă antetele necesare, sau verifică adresa.",
       "notTermix": "Nu există un server Termix la această adresă. Dacă rulează pe o cale, includeți-o, de exemplu https://example.com/termix.",
       "syncOff": "Acest server Termix are pluginul Sync dezactivat. Un administrator îl poate activa în secțiunea Plugins de pe server, apoi puteți încerca din nou.",
       "versionMismatch": "Acest server rulează o versiune mai veche de Termix. Actualizați-l la 2.9 sau mai nou pentru a-l conecta.",

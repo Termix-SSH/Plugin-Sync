@@ -142,7 +142,13 @@
       "noCert": "No se ha seleccionado ningún archivo",
       "certPassphrase": "Frase de contraseña",
       "allowInvalidCertificate": "Confiar en un certificado autofirmado",
-      "allowInvalidCertificateHint": "Solo para tu propio servidor, cuando su certificado no proviene de una autoridad conocida."
+      "allowInvalidCertificateHint": "Solo para tu propio servidor, cuando su certificado no proviene de una autoridad conocida.",
+      "signIn": "Iniciar sesión en el proxy de inicio de sesión",
+      "signInHint": "Para un proxy de inicio de sesión como Authelia o Authentik. Abre su página de inicio de sesión y conserva su cookie como encabezado.",
+      "signInTitle": "Iniciar sesión en tu proxy de inicio de sesión",
+      "signedIn": "Sesión iniciada en el proxy de inicio de sesión",
+      "signInNoCookie": "El servidor respondió sin un inicio de sesión de proxy, por lo que no había nada que conservar",
+      "signInFailed": "No se pudo iniciar sesión en el proxy de inicio de sesión"
     },
     "minutesAgo_one": "Hace {{count}} minuto",
     "minutesAgo_many": "Hace {{count}} minutos",
@@ -160,7 +166,7 @@
       "tlsUntrusted": "El certificado del servidor no es de confianza. Si es tu propio servidor con un certificado autofirmado, activa la opción de abajo.",
       "basicAuthRequired": "Algo delante del servidor solicita un nombre de usuario y una contraseña. Introdúcelos a continuación.",
       "clientCertInvalid": "El certificado del cliente o su frase de paso no son válidos, o el servidor no los ha aceptado.",
-      "proxyLogin": "Una página de inicio de sesión o un proxy ha respondido en lugar de Termix. Añade los encabezados que necesita a continuación o comprueba la dirección.",
+      "proxyLogin": "Una página de inicio de sesión o un proxy respondió en lugar de Termix. Inicia sesión en él a continuación o añade los encabezados que necesita, o comprueba la dirección.",
       "notTermix": "No hay un servidor de Termix en esa dirección. Si se ejecuta en una ruta, inclúyela, como https://ejemplo.com/termix.",
       "syncOff": "Ese servidor de Termix tiene el complemento Sync desactivado. Un administrador puede activarlo en Complementos en el servidor y luego volver a intentarlo.",
       "versionMismatch": "Ese servidor ejecuta una versión antigua de Termix. Actualízalo a la 2.9 o superior para vincularlo.",

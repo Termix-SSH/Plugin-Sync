@@ -143,7 +143,13 @@
       "noCert": "Nevybraný žiadny súbor",
       "certPassphrase": "Prístupová fráza",
       "allowInvalidCertificate": "Dôverovať samopodpísanému certifikátu",
-      "allowInvalidCertificateHint": "Len pre váš vlastný server, keď jeho certifikát nie je od známej autority."
+      "allowInvalidCertificateHint": "Len pre váš vlastný server, keď jeho certifikát nie je od známej autority.",
+      "signIn": "Prihlásiť sa do prihlasovacieho proxy",
+      "signInHint": "Pre prihlasovacie proxy ako Authelia alebo Authentik. Otvorí ich prihlasovaciu stránku a uloží ich cookie ako hlavičku.",
+      "signInTitle": "Prihláste sa do svojho prihlasovacieho proxy",
+      "signedIn": "Prihlásený do prihlasovacieho proxy",
+      "signInNoCookie": "Server odpovedal bez prihlásenia cez proxy, takže nebolo čo uložiť",
+      "signInFailed": "Nepodarilo sa prihlásiť do prihlasovacieho proxy"
     },
     "minutesAgo_one": "pred {{count}} minútou",
     "minutesAgo_few": "pred {{count}} minútami",
@@ -164,7 +170,7 @@
       "tlsUntrusted": "Certifikát servera nie je dôveryhodný. Ak ide o váš vlastný server s vlastným certifikátom, zapnite možnosť nižšie.",
       "basicAuthRequired": "Niečo pred serverom vyžaduje používateľské meno a heslo. Zadajte ich nižšie.",
       "clientCertInvalid": "Klientsky certifikát alebo jeho heslo nie je platné, alebo ho server neprijal.",
-      "proxyLogin": "Namiesto Termix odpovedala prihlasovacia stránka alebo proxy. Pridajte potrebné hlavičky nižšie alebo skontrolujte adresu.",
+      "proxyLogin": "Namiesto Termix odpovedala prihlasovacia stránka alebo proxy. Prihláste sa do nej nižšie, pridajte potrebné hlavičky, alebo skontrolujte adresu.",
       "notTermix": "Na tejto adrese nie je server Termix. Ak beží pod cestou, zahrňte ju, napr. https://example.com/termix.",
       "syncOff": "Funkcia Sync na tomto serveri Termix je vypnutá. Správca ju môže zapnúť v časti Pluginy na serveri a potom to skúste znova.",
       "versionMismatch": "Tento server beží na staršej verzii Termix. Pre prepojenie ho aktualizujte na verziu 2.9 alebo novšiu.",

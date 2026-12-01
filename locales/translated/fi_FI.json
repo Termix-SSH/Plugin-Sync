@@ -141,7 +141,13 @@
       "noCert": "Tiedostoa ei ole valittu",
       "certPassphrase": "Salasana",
       "allowInvalidCertificate": "Luota itseallekirjoitettuun sertifikaattiin",
-      "allowInvalidCertificateHint": "Vain omalle palvelimelle, kun sen sertifikaatti ei ole tunnetulta viranomaiselta."
+      "allowInvalidCertificateHint": "Vain omalle palvelimelle, kun sen sertifikaatti ei ole tunnetulta viranomaiselta.",
+      "signIn": "Kirjaudu sisään kirjautumisvälityspalvelimeen",
+      "signInHint": "Kirjautumisvälityspalvelimille kuten Authelia tai Authentik. Avaa sen kirjautumissivun ja tallentaa sen evästeen otsakkeeksi.",
+      "signInTitle": "Kirjaudu sisään kirjautumisvälityspalvelimeesi",
+      "signedIn": "Kirjautunut sisään kirjautumisvälityspalvelimeen",
+      "signInNoCookie": "Palvelin vastasi ilman välityspalvelimen kirjautumista, joten tallennettavaa ei ollut",
+      "signInFailed": "Kirjautuminen kirjautumisvälityspalvelimeen epäonnistui"
     },
     "minutesAgo_one": "{{count}} minuutti sitten",
     "minutesAgo_other": "{{count}} minuuttia sitten",
@@ -156,7 +162,7 @@
       "tlsUntrusted": "Palvelimen sertifikaattia ei luoteta. Jos kyseessä on oma palvelimesi, jossa on itse allekirjoitettu sertifikaatti, ota alla oleva vaihtoehto käyttöön.",
       "basicAuthRequired": "Palvelimen edessä oleva komponentti pyytää käyttäjätunnusta ja salasanaa. Syötä ne alla.",
       "clientCertInvalid": "Asiakassertifikaatti tai sen salasanake ei ole voimassa, tai palvelin ei hyväksynyt sitä.",
-      "proxyLogin": "Kirjautumissivu tai välityspalvelin vastasi Termixin sijaan. Lisää tarvittavat otsikot alla tai tarkista osoite.",
+      "proxyLogin": "Kirjautumissivu tai välityspalvelin vastasi Termixin sijaan. Kirjaudu siihen alla tai lisää tarvittavat otsakkeet, tai tarkista osoite.",
       "notTermix": "Termix-palvelinta ei löydy kyseisestä osoitteesta. Jos se toimii polun takana, sisällytä se osoitteeseen, kuten https://example.com/termix.",
       "syncOff": "Sync-liitännäinen on kytketty pois päältä kyseisellä Termix-palvelimella. Ylläpitäjä voi ottaa sen käyttöön palvelimen Liitännäiset-osiosta, jonka jälkeen voit yrittää uudelleen.",
       "versionMismatch": "Palvelimella on vanhempi Termix-versio. Päivitä se versioon 2.9 tai uudempa, jotta voit yhdistää sen.",

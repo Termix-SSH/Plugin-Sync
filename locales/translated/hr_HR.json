@@ -142,7 +142,13 @@
       "noCert": "Nije odabrana datoteka",
       "certPassphrase": "Lozinka certifikata",
       "allowInvalidCertificate": "Povjeri samopotpisani certifikat",
-      "allowInvalidCertificateHint": "Samo za vlastiti poslužitelj, kada njegov certifikat nije izdan od poznatog izdavača."
+      "allowInvalidCertificateHint": "Samo za vlastiti poslužitelj, kada njegov certifikat nije izdan od poznatog izdavača.",
+      "signIn": "Prijava na proxy za prijavu",
+      "signInHint": "Za proxy za prijavu poput Authelie ili Authentika. Otvara njegovu stranicu za prijavu i čuva njegov kolačić kao zaglavlje.",
+      "signInTitle": "Prijava na vaš proxy za prijavu",
+      "signedIn": "Prijavljeni ste na proxy za prijavu",
+      "signInNoCookie": "Poslužitelj je odgovorio bez prijave putem proxyja, pa nije bilo što sačuvati",
+      "signInFailed": "Prijava na proxy za prijavu nije uspjela"
     },
     "minutesAgo_one": "prije {{count}} minute",
     "minutesAgo_few": "prije {{count}} minute",
@@ -160,7 +166,7 @@
       "tlsUntrusted": "Certifikat poslužitelja nije pouzdan. Ako je ovo vaš vlastiti poslužitelj s samopotpisanim certifikatom, uključite opciju ispod.",
       "basicAuthRequired": "Nešto ispred poslužitelja traži korisničko ime i lozinku. Unesite ih ispod.",
       "clientCertInvalid": "Klijentski certifikat ili njegova lozinka nisu valjani ili ih poslužitelj nije prihvatio.",
-      "proxyLogin": "Umjesto Termixa odgovorila je prijavna stranica ili proxy. Dodajte potrebne zaglavlja ispod ili provjerite adresu.",
+      "proxyLogin": "Stranica za prijavu ili proxy je odgovorio umjesto Termixa. Prijavite se na nju u nastavku ili dodajte potrebna zaglavlja, ili provjerite adresu.",
       "notTermix": "Na toj adresi nema Termix poslužitelja. Ako radi pod putanjom, uključite je, npr. https://example.com/termix.",
       "syncOff": "Na tom Termix poslužitelju dodatak za Sinkronizaciju je isključen. Administrator ga može uključiti u postavkama Dodataka na poslužitelju, nakon čega pokušajte ponovno.",
       "versionMismatch": "Taj poslužitelj koristi stariju verziju Termixa. Ažurirajte ga na verziju 2.9 ili noviju kako biste ga povezali.",

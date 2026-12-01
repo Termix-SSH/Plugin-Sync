@@ -142,7 +142,13 @@
       "noCert": "Nav izvēlēts fails",
       "certPassphrase": "Paroles frāze",
       "allowInvalidCertificate": "Uzticēties pašparakstītam sertifikātam",
-      "allowInvalidCertificateHint": "Tikai savam serverim, ja tā sertifikāts nav no zināma izdevēja."
+      "allowInvalidCertificateHint": "Tikai savam serverim, ja tā sertifikāts nav no zināma izdevēja.",
+      "signIn": "Pieslēgties pieteikšanās starpniekserverim",
+      "signInHint": "Pieteikšanās starpniekserverim, piemēram, Authelia vai Authentik. Atver tā pieteikšanās lapu un saglabā tā sīkdatni kā galveni.",
+      "signInTitle": "Pieslēgties savam pieteikšanās starpniekserverim",
+      "signedIn": "Pieslēgts pieteikšanās starpniekserverim",
+      "signInNoCookie": "Serveris atbildēja bez starpniekservera pieteikšanās, tāpēc nebija ko saglabāt",
+      "signInFailed": "Neizdevās pieslēgties pieteikšanās starpniekserverim"
     },
     "minutesAgo_zero": "pirms {{count}} minūtēm",
     "minutesAgo_one": "pirms {{count}} minūtes",
@@ -160,7 +166,7 @@
       "tlsUntrusted": "Servera sertifikāts nav uzticams. Ja šis ir jūsu pats serveris ar pašparakstītu sertifikātu, ieslēdziet zemāk esošo opciju.",
       "basicAuthRequired": "Kaut kas pirms servera prasa lietotājvārdu un paroli. Ievadiet tos zemāk.",
       "clientCertInvalid": "Klienta sertifikāts vai tā parolfrāze nav derīga, vai arī servers to nepieņēma.",
-      "proxyLogin": "Vietā Termix atbildēja pieteikšanās lapa vai starpniekserveris. Zemāk pievienojiet nepieciešamās galvenes vai pārbaudiet adresi.",
+      "proxyLogin": "Vietā Termix atbildēja pieteikšanās lapa vai starpniekserveris. Pieslēdzieties tai zemāk vai pievienojiet nepieciešamās galvenes, vai pārbaudiet adresi.",
       "notTermix": "Šajā adresē nav Termix servera. Ja tas darbojas zem ceļa, iekļaujiet to, piemēram, https://example.com/termix.",
       "syncOff": "Šajā Termix serverī ir atslēgts Sinhronizācijas spraudnis. Administrators to var ieslēgt serverī sadaļā Spraudņi, pēc tam mēģiniet vēlreiz.",
       "versionMismatch": "Šis servers izmanto vecāku Termix versiju. Atjauniniet to uz 2.9 vai jaunāku, lai izveidotu saiti.",

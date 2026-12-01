@@ -141,7 +141,13 @@
       "noCert": "Geen bestand gekozen",
       "certPassphrase": "Wachtwoordzin",
       "allowInvalidCertificate": "Een zelfondertekend certificaat vertrouwen",
-      "allowInvalidCertificateHint": "Alleen voor je eigen server, wanneer het certificaat niet afkomstig is van een bekende autoriteit."
+      "allowInvalidCertificateHint": "Alleen voor je eigen server, wanneer het certificaat niet afkomstig is van een bekende autoriteit.",
+      "signIn": "Inloggen bij de loginproxy",
+      "signInHint": "Voor een loginproxy zoals Authelia of Authentik. Opent de inlogpagina en bewaart de cookie als header.",
+      "signInTitle": "Inloggen bij je loginproxy",
+      "signedIn": "Ingelogd bij de loginproxy",
+      "signInNoCookie": "De server antwoordde zonder een proxy-inlog, dus er was niets om op te slaan",
+      "signInFailed": "Kan niet inloggen bij de loginproxy"
     },
     "minutesAgo_one": "{{count}} minuut geleden",
     "minutesAgo_other": "{{count}} minuten geleden",
@@ -156,7 +162,7 @@
       "tlsUntrusted": "Het servercertificaat is niet vertrouwd. Als dit uw eigen server is met een zelfondertekend certificaat, schakel dan de optie hieronder in.",
       "basicAuthRequired": "Er wordt voor de server om een gebruikersnaam en wachtwoord gevraagd. Voer deze hieronder in.",
       "clientCertInvalid": "Het clientcertificaat of de wachtzin is ongeldig, of de server heeft het niet geaccepteerd.",
-      "proxyLogin": "Er werd een inlogpagina of proxy teruggegeven in plaats van Termix. Voeg hieronder de benodigde headers toe, of controleer het adres.",
+      "proxyLogin": "Er werd een inlogpagina of proxy teruggegeven in plaats van Termix. Log hieronder in, voeg de benodigde headers toe, of controleer het adres.",
       "notTermix": "Op dat adres draait geen Termix-server. Als het onder een pad draait, neem dat dan mee, zoals https://example.com/termix.",
       "syncOff": "De Sync-plugin is op die Termix-server uitgeschakeld. Een beheerder kan deze inschakelen via Plugins op de server. Probeer het daarna opnieuw.",
       "versionMismatch": "Die server draait een oudere versie van Termix. Werk deze bij naar 2.9 of hoger om te koppelen.",

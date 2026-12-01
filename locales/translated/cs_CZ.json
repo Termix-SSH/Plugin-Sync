@@ -143,7 +143,13 @@
       "noCert": "Nebyl vybrán žádný soubor",
       "certPassphrase": "Přístupová fráze",
       "allowInvalidCertificate": "Důvěřovat self-signed certifikátu",
-      "allowInvalidCertificateHint": "Pouze pro vlastní server, pokud jeho certifikát není od známé autority."
+      "allowInvalidCertificateHint": "Pouze pro vlastní server, pokud jeho certifikát není od známé autority.",
+      "signIn": "Přihlásit se k přihlašovacímu proxy serveru",
+      "signInHint": "Pro přihlašovací proxy servery jako Authelia nebo Authentik. Otevře jejich přihlašovací stránku a uloží jejich cookie jako hlavičku.",
+      "signInTitle": "Přihlásit se k vašemu přihlašovacímu proxy serveru",
+      "signedIn": "Přihlášeno k přihlašovacímu proxy serveru",
+      "signInNoCookie": "Server odpověděl bez přihlášení k proxy, takže nebylo co uložit",
+      "signInFailed": "Nelze se přihlásit k přihlašovacímu proxy serveru"
     },
     "minutesAgo_one": "před {{count}} minutou",
     "minutesAgo_few": "před {{count}} minutami",
@@ -164,7 +170,7 @@
       "tlsUntrusted": "Certifikát serveru není důvěryhodný. Pokud je to váš vlastní server s vlastním certifikátem, povolte možnost níže.",
       "basicAuthRequired": "Něco před serverem vyžaduje uživatelské jméno a heslo. Zadejte je níže.",
       "clientCertInvalid": "Klientský certifikát nebo jeho přístupové heslo nejsou platné, nebo je server nepřijal.",
-      "proxyLogin": "Místo Termix odpověděla přihlašovací stránka nebo proxy. Přidejte níže požadované hlavičky nebo zkontrolujte adresu.",
+      "proxyLogin": "Místo Termix odpověděla přihlašovací stránka nebo proxy server. Přihlaste se k ní níže nebo přidejte požadované hlavičky, případně zkontrolujte adresu.",
       "notTermix": "Na této adrese není server Termix. Pokud běží na konkrétní cestě, přidejte ji, například https://example.com/termix.",
       "syncOff": "Na tomto serveru Termix je plugin Sync vypnutý. Správce ho může zapnout v sekci Pluginy na serveru a poté akci zopakovat.",
       "versionMismatch": "Tento server používá starší verzi Termix. Pro propojení jej aktualizujte na verzi 2.9 nebo novější.",

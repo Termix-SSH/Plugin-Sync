@@ -142,7 +142,13 @@
       "noCert": "Aucun fichier sélectionné",
       "certPassphrase": "Phrase de passe",
       "allowInvalidCertificate": "Faire confiance à un certificat auto-signé",
-      "allowInvalidCertificateHint": "Uniquement pour votre propre serveur, lorsque son certificat n’est pas émis par une autorité de confiance."
+      "allowInvalidCertificateHint": "Uniquement pour votre propre serveur, lorsque son certificat n’est pas émis par une autorité de confiance.",
+      "signIn": "Se connecter au proxy d'authentification",
+      "signInHint": "Pour un proxy d'authentification comme Authelia ou Authentik. Ouvre sa page de connexion et conserve son cookie en tant qu'en-tête.",
+      "signInTitle": "Se connecter à votre proxy d'authentification",
+      "signedIn": "Connecté au proxy d'authentification",
+      "signInNoCookie": "Le serveur a répondu sans authentification de proxy, donc il n'y avait rien à conserver",
+      "signInFailed": "Impossible de se connecter au proxy d'authentification"
     },
     "minutesAgo_one": "il y a {{count}} minute",
     "minutesAgo_many": "il y a {{count}} minutes",
@@ -160,7 +166,7 @@
       "tlsUntrusted": "Le certificat du serveur n'est pas fiable. S'il s'agit de votre propre serveur avec un certificat autosigné, activez l'option ci-dessous.",
       "basicAuthRequired": "Un élément situé devant le serveur demande un nom d'utilisateur et un mot de passe. Saisissez-les ci-dessous.",
       "clientCertInvalid": "Le certificat client ou sa phrase de passe n'est pas valide, ou le serveur ne l'a pas accepté.",
-      "proxyLogin": "Une page de connexion ou un proxy a répondu à la place de Termix. Ajoutez les en-têtes requis ci-dessous, ou vérifiez l'adresse.",
+      "proxyLogin": "Une page de connexion ou un proxy a répondu au lieu de Termix. Connectez-vous ci-dessous ou ajoutez les en-têtes requis, ou vérifiez l'adresse.",
       "notTermix": "Aucun serveur Termix n'est présent à cette adresse. S'il fonctionne sous un chemin, incluez-le, par exemple https://example.com/termix.",
       "syncOff": "Ce serveur Termix a le plugin Sync désactivé. Un administrateur peut l’activer dans Plugins sur le serveur, puis réessayer.",
       "versionMismatch": "Ce serveur exécute une ancienne version de Termix. Mettez-le à jour vers la version 2.9 ou plus récente pour l'associer.",

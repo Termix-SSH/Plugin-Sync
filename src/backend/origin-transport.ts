@@ -60,13 +60,21 @@ export function createDefaultOriginReader(
   };
 }
 
+// A host whose owner has no known link reloads the links at most this often,
+// so a link made a moment ago counts before the next scheduled refresh.
+const MISS_REFRESH_MS = 5_000;
+
 export function createOriginTransport(options: {
   links: () => Promise<SyncLinkInfo[]>;
   defaultRemote: () => boolean | Promise<boolean>;
+  now?: () => number;
 }) {
   const linked = new Map<string, SyncLinkInfo>();
+  const now = options.now ?? Date.now;
+  let refreshedAt = -Infinity;
 
   async function refresh(): Promise<void> {
+    refreshedAt = now();
     try {
       const list = await options.links();
       linked.clear();
@@ -79,6 +87,9 @@ export function createOriginTransport(options: {
 
   async function claims(_hostId: number, host?: OriginHost): Promise<boolean> {
     if (!host?.syncId || !host.userId || host.localOnly) return false;
+    if (!linked.has(host.userId) && now() - refreshedAt >= MISS_REFRESH_MS) {
+      await refresh();
+    }
     if (!linked.has(host.userId)) return false;
     if (host.connectionOrigin === "local") return false;
     return (

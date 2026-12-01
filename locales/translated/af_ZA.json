@@ -141,7 +141,13 @@
       "noCert": "Geen lêer gekies nie",
       "certPassphrase": "Wagwoord",
       "allowInvalidCertificate": "Vertrou 'n selfondertekende sertifikaat",
-      "allowInvalidCertificateHint": "Slegs vir jou eie bediener, wanneer sy sertifikaat nie van 'n bekende owerheid is nie."
+      "allowInvalidCertificateHint": "Slegs vir jou eie bediener, wanneer sy sertifikaat nie van 'n bekende owerheid is nie.",
+      "signIn": "Meld aan by die aanmeldproxy",
+      "signInHint": "Vir 'n aanmeldproxy soos Authelia of Authentik. Maak die aanmeldblad oop en bewaar die koekie as 'n kop.",
+      "signInTitle": "Meld aan by jou aanmeldproxy",
+      "signedIn": "Aangemeld by die aanmeldproxy",
+      "signInNoCookie": "Die bediener het geantwoord sonder 'n proxy-aanmelding, so daar was niks om te bewaar nie",
+      "signInFailed": "Kon nie by die aanmeldproxy aanmeld nie"
     },
     "minutesAgo_one": "{{count}} minuut gelede",
     "minutesAgo_other": "{{count}} minute gelede",
@@ -156,7 +162,7 @@
       "tlsUntrusted": "Die bedienersertifikaat word nie vertrou nie. As dit jou eie bediener is met 'n self-ondertekende sertifikaat, skakel die opsie hieronder aan.",
       "basicAuthRequired": "Iets voor die bediener vra vir 'n gebruikersnaam en wagwoord. Voer dit hieronder in.",
       "clientCertInvalid": "Die kliëntsertifikaat of sy wagwoord is nie geldig nie, of die bediener het dit nie aanvaar nie.",
-      "proxyLogin": "'n Aanmeldblad of proxy het geantwoord in plaas van Termix. Voeg die koppe by wat dit benodig hieronder, of kontroleer die adres.",
+      "proxyLogin": "'n Aanmeldblad of proxy het geantwoord in plaas van Termix. Meld hieronder aan, voeg die koppe by wat dit benodig, of kontroleer die adres.",
       "notTermix": "Daar is geen Termix-bedriener op daardie adres nie. As dit onder 'n pad loop, sluit dit in, soos https://example.com/termix.",
       "syncOff": "Daardie Termix-bedienaar het die Sinkroniseer-plug-in afgeskakel. ’n Admin kan dit inskakel onder Plug-ins op die bedienaar, en dan weer probeer.",
       "versionMismatch": "Daardie bediener loop 'n ouer Termix. Werk dit op na 2.9 of nuwer om te koppel.",

@@ -140,7 +140,13 @@
       "noCert": "선택된 파일 없음",
       "certPassphrase": "암호구",
       "allowInvalidCertificate": "자체 서명 인증서 신뢰",
-      "allowInvalidCertificateHint": "인증서가 알려진 기관에서 발급되지 않은 경우에만 자신의 서버에 대해 사용하세요."
+      "allowInvalidCertificateHint": "인증서가 알려진 기관에서 발급되지 않은 경우에만 자신의 서버에 대해 사용하세요.",
+      "signIn": "로그인 프록시에 로그인",
+      "signInHint": "Authelia 또는 Authentik와 같은 로그인 프록시용입니다. 로그인 페이지를 열며 쿠키를 헤더로 유지합니다.",
+      "signInTitle": "로그인 프록시에 로그인",
+      "signedIn": "로그인 프록시에 로그인됨",
+      "signInNoCookie": "서버가 프록시 로그인 없이 응답하여 유지할 내용이 없습니다",
+      "signInFailed": "로그인 프록시에 로그인할 수 없습니다"
     },
     "minutesAgo_other": "{{count}}분 전",
     "hoursAgo_other": "{{count}}시간 전",
@@ -152,7 +158,7 @@
       "tlsUntrusted": "서버 인증서가 신뢰되지 않습니다. 자체 서명 인증서를 사용하는 자체 서버인 경우 아래 옵션을 켜세요.",
       "basicAuthRequired": "서버 앞에 있는 구성 요소에서 사용자 이름과 비밀번호를 요청합니다. 아래에 입력하세요.",
       "clientCertInvalid": "클라이언트 인증서 또는 암호 구문이 유효하지 않거나 서버가 이를 수락하지 않았습니다.",
-      "proxyLogin": "Termix 대신 로그인 페이지나 프록시가 응답했습니다. 필요한 헤더를 아래에 추가하거나 주소를 확인하세요.",
+      "proxyLogin": "Termix 대신 로그인 페이지나 프록시가 응답했습니다. 아래에서 로그인하거나 필요한 헤더를 추가하거나 주소를 확인하세요.",
       "notTermix": "해당 주소에 Termix 서버가 없습니다. 경로 아래에서 실행 중인 경우 https://example.com/termix와 같이 포함하세요.",
       "syncOff": "해당 Termix 서버에서 동기화 플러그인이 꺼져 있습니다. 관리자가 서버의 플러그인에서 이를 켜고 다시 시도할 수 있습니다.",
       "versionMismatch": "해당 서버는 구버전 Termix를 실행 중입니다. 연결하려면 2.9 이상으로 업데이트하세요.",

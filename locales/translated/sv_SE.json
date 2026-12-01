@@ -141,7 +141,13 @@
       "noCert": "Ingen fil vald",
       "certPassphrase": "Lösenfras",
       "allowInvalidCertificate": "Lita på ett självsignerat certifikat",
-      "allowInvalidCertificateHint": "Endast för din egen server, när dess certifikat inte kommer från en känd auktoritet."
+      "allowInvalidCertificateHint": "Endast för din egen server, när dess certifikat inte kommer från en känd auktoritet.",
+      "signIn": "Logga in på inloggningsproxyn",
+      "signInHint": "För en inloggningsproxy som Authelia eller Authentik. Öppnar dess inloggnings sida och sparar dess cookie som en header.",
+      "signInTitle": "Logga in på din inloggningsproxy",
+      "signedIn": "Inloggad på inloggningsproxyn",
+      "signInNoCookie": "Servern svarade utan en proxy-inloggning, så det fanns inget att spara",
+      "signInFailed": "Kunde inte logga in på inloggningsproxyn"
     },
     "minutesAgo_one": "{{count}} minut sedan",
     "minutesAgo_other": "{{count}} minuter sedan",
@@ -156,7 +162,7 @@
       "tlsUntrusted": "Serverns certifikat är inte betrodd. Om detta är din egen server med ett självsignerat certifikat, aktivera alternativet nedan.",
       "basicAuthRequired": "Något framför servern ber om ett användarnamn och lösenord. Ange dem nedan.",
       "clientCertInvalid": "Klientcertifikatet eller dess lösenfras är inte giltig, eller så accepterade inte servern det.",
-      "proxyLogin": "En inloggningssida eller proxy svarade istället för Termix. Lägg till de headers den behöver nedan, eller kontrollera adressen.",
+      "proxyLogin": "En inloggningssida eller proxy svarade istället för Termix. Logga in på den nedan eller lägg till de headers den behöver, eller kontrollera adressen.",
       "notTermix": "Det finns ingen Termix-server på den adressen. Om den körs under en sökväg, inkludera den, som https://example.com/termix.",
       "syncOff": "Den Termix-servern har Synkronisera-tillägget inaktiverat. En administratör kan aktivera det under Tillägg på servern och sedan försöka igen.",
       "versionMismatch": "Den servern kör en äldre version av Termix. Uppdatera den till 2.9 eller nyare för att länka.",

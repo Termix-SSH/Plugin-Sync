@@ -69,6 +69,16 @@ function problemText(
   }
 }
 
+// What was last typed for a server, kept in memory for this run of the app,
+// so trying again (or the dialog opening anew) still sends the proxy headers
+// a login proxy needs. Never written to disk.
+let lastTarget: ServerTarget | null = null;
+
+/** Test seam. */
+export function forgetLastLinkTarget(): void {
+  lastTarget = null;
+}
+
 export function LinkServerDialog({
   open,
   onOpenChange,
@@ -78,13 +88,23 @@ export function LinkServerDialog({
   const { t } = useTranslation();
   const [step, setStep] = useState<Step>(relogin ? "signin" : "server");
   const [savedUrls, setSavedUrls] = useState<string[]>(getSavedServerUrls);
-  const [target, setTarget] = useState<ServerTarget>({
-    serverUrl: relogin?.serverUrl ?? "",
-    customHeaders: [],
-    basicAuth: null,
-    clientCert: null,
-    allowInvalidCertificate: false,
-  });
+  const [target, setTargetState] = useState<ServerTarget>(() =>
+    !relogin && lastTarget
+      ? lastTarget
+      : {
+          serverUrl: relogin?.serverUrl ?? "",
+          customHeaders: [],
+          basicAuth: null,
+          clientCert: null,
+          allowInvalidCertificate: false,
+        },
+  );
+  const setTarget: typeof setTargetState = (next) =>
+    setTargetState((current) => {
+      const value = typeof next === "function" ? next(current) : next;
+      if (!relogin) lastTarget = value;
+      return value;
+    });
   const [showAdvanced, setShowAdvanced] = useState(false);
   const [checking, setChecking] = useState(false);
   const [problem, setProblem] = useState<string | null>(null);
@@ -121,12 +141,13 @@ export function LinkServerDialog({
       .catch(() => {});
   }, [open, relogin]);
 
-  const handleCheck = async () => {
+  const handleCheck = async (override?: ServerTarget) => {
+    const current = override ?? target;
     setChecking(true);
     setProblem(null);
     setProblemKind(null);
     try {
-      const result = await probeServer(target);
+      const result = await probeServer(current);
       if (!result.ok) {
         setProblemKind(result.problem ?? null);
         setProblem(problemText(t, result.problem, result.message));
@@ -137,7 +158,7 @@ export function LinkServerDialog({
         ) {
           setShowAdvanced(true);
         }
-        if (result.problem === "basic_auth_required" && !target.basicAuth) {
+        if (result.problem === "basic_auth_required" && !current.basicAuth) {
           setTarget((current) => ({
             ...current,
             basicAuth: { username: "", password: "" },
@@ -339,6 +360,10 @@ export function LinkServerDialog({
               basicAuth={target.basicAuth ?? null}
               clientCert={target.clientCert ?? null}
               onChange={(next) => setTarget({ ...target, ...next })}
+              serverUrl={target.serverUrl}
+              onProxySignedIn={(customHeaders) =>
+                void handleCheck({ ...target, customHeaders })
+              }
             />
           )}
 

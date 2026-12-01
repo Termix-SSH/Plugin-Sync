@@ -142,7 +142,13 @@
       "noCert": "Nenhum arquivo escolhido",
       "certPassphrase": "Senha de proteção",
       "allowInvalidCertificate": "Confiar em um certificado autoassinado",
-      "allowInvalidCertificateHint": "Apenas para seu próprio servidor, quando seu certificado não é de uma autoridade conhecida."
+      "allowInvalidCertificateHint": "Apenas para seu próprio servidor, quando seu certificado não é de uma autoridade conhecida.",
+      "signIn": "Entrar no proxy de autenticação",
+      "signInHint": "Para um proxy de autenticação como Authelia ou Authentik. Abre a página de login e mantém o cookie como um cabeçalho.",
+      "signInTitle": "Entrar no seu proxy de autenticação",
+      "signedIn": "Autenticado no proxy de autenticação",
+      "signInNoCookie": "O servidor respondeu sem autenticação de proxy, então não havia nada para manter",
+      "signInFailed": "Não foi possível entrar no proxy de autenticação"
     },
     "minutesAgo_one": "{{count}} minuto atrás",
     "minutesAgo_many": "{{count}} minutos atrás",
@@ -160,7 +166,7 @@
       "tlsUntrusted": "O certificado do servidor não é confiável. Se este for seu próprio servidor com um certificado autoassinado, ative a opção abaixo.",
       "basicAuthRequired": "Algo antes do servidor está solicitando um nome de usuário e senha. Insira-os abaixo.",
       "clientCertInvalid": "O certificado do cliente ou sua senha não são válidos, ou o servidor não os aceitou.",
-      "proxyLogin": "Uma página de login ou proxy respondeu em vez do Termix. Adicione os cabeçalhos necessários abaixo ou verifique o endereço.",
+      "proxyLogin": "Uma página de login ou proxy respondeu em vez do Termix. Faça login nele abaixo ou adicione os cabeçalhos necessários, ou verifique o endereço.",
       "notTermix": "Não há um servidor Termix nesse endereço. Se ele estiver em um caminho, inclua-o, como https://example.com/termix.",
       "syncOff": "Aquele servidor Termix tem o plugin Sync desativado. Um administrador pode ativá-lo em Plugins no servidor e, em seguida, tentar novamente.",
       "versionMismatch": "Esse servidor executa uma versão antiga do Termix. Atualize-o para a versão 2.9 ou mais recente para vincular.",

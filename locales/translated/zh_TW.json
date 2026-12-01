@@ -140,7 +140,13 @@
       "noCert": "未選擇檔案",
       "certPassphrase": "密碼片語",
       "allowInvalidCertificate": "信任自我簽署憑證",
-      "allowInvalidCertificateHint": "僅適用於您自己的伺服器，且其憑證並非來自已知憑證授權單位時。"
+      "allowInvalidCertificateHint": "僅適用於您自己的伺服器，且其憑證並非來自已知憑證授權單位時。",
+      "signIn": "登入登入代理",
+      "signInHint": "適用於 Authelia 或 Authentik 等登入代理。將開啟其登入頁面，並將 Cookie 保留為標頭。",
+      "signInTitle": "登入您的登入代理",
+      "signedIn": "已登入登入代理",
+      "signInNoCookie": "伺服器回應時未包含代理登入資訊，因此沒有內容可保留",
+      "signInFailed": "無法登入登入代理"
     },
     "minutesAgo_other": "{{count}} 分鐘前",
     "hoursAgo_other": "{{count}} 小時前",
@@ -152,7 +158,7 @@
       "tlsUntrusted": "伺服器憑證不受信任。如果您使用的是自簽憑證的伺服器，請開啟下方的選項。",
       "basicAuthRequired": "伺服器前方有機制要求輸入使用者名稱與密碼。請在下方輸入。",
       "clientCertInvalid": "用戶端憑證或其密碼片語無效，或伺服器未接受該憑證。",
-      "proxyLogin": "回應的是登入頁面或代理伺服器，而非 Termix。請在下方新增所需的標頭，或檢查網址。",
+      "proxyLogin": "回應的是登入頁面或代理，而非 Termix。請在下方登入，或新增所需的標頭，或檢查網址。",
       "notTermix": "該地址沒有 Termix 伺服器。如果伺服器運行在特定路徑下，請包含該路徑，例如 https://example.com/termix。",
       "syncOff": "該 Termix 伺服器已關閉同步外掛程式。管理員可在伺服器的「外掛程式」中將其開啟，然後再試一次。",
       "versionMismatch": "該伺服器運行的是舊版 Termix。請更新至 2.9 或更新版本以進行連結。",

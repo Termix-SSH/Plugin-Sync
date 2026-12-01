@@ -1,4 +1,4 @@
-import { cleanup, render, screen } from "@testing-library/react";
+import { cleanup, fireEvent, render, screen } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
 
 vi.mock("../../src/frontend/sync/api", () => ({
@@ -17,10 +17,13 @@ vi.mock("@termix-ssh/plugin-sdk/frontend", async (importOriginal) => ({
 }));
 
 const { SurfaceScope } = await import("@termix-ssh/plugin-sdk/ui");
-const { LinkServerDialog } =
+const { LinkServerDialog, forgetLastLinkTarget } =
   await import("../../src/frontend/sync/LinkServerDialog");
 
-afterEach(cleanup);
+afterEach(() => {
+  cleanup();
+  forgetLastLinkTarget();
+});
 
 describe("LinkServerDialog", () => {
   it("opens inline in the surface instead of a popup", () => {
@@ -31,5 +34,33 @@ describe("LinkServerDialog", () => {
     );
     expect(screen.getByText("sync.wizard.title")).toBeTruthy();
     expect(screen.queryByRole("dialog")).toBeNull();
+  });
+
+  it("keeps the address and proxy headers when opened again (Termix#1995)", () => {
+    const first = render(
+      <SurfaceScope kind="tab">
+        <LinkServerDialog open onOpenChange={() => {}} onLinked={() => {}} />
+      </SurfaceScope>,
+    );
+    fireEvent.change(
+      screen.getByPlaceholderText("https://termix.example.com"),
+      {
+        target: { value: "https://termix.lan" },
+      },
+    );
+    first.unmount();
+
+    render(
+      <SurfaceScope kind="tab">
+        <LinkServerDialog open onOpenChange={() => {}} onLinked={() => {}} />
+      </SurfaceScope>,
+    );
+    expect(
+      (
+        screen.getByPlaceholderText(
+          "https://termix.example.com",
+        ) as HTMLInputElement
+      ).value,
+    ).toBe("https://termix.lan");
   });
 });

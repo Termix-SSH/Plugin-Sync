@@ -141,7 +141,13 @@
       "noCert": "Ingen fil valgt",
       "certPassphrase": "Passfrase",
       "allowInvalidCertificate": "Stol på et selvsignert sertifikat",
-      "allowInvalidCertificateHint": "Kun for din egen server, når sertifikatet ikke er fra en kjent autoritet."
+      "allowInvalidCertificateHint": "Kun for din egen server, når sertifikatet ikke er fra en kjent autoritet.",
+      "signIn": "Logg inn i påloggingsproxyen",
+      "signInHint": "For en påloggingsproxy som Authelia eller Authentik. Åpner påloggingssiden og lagrer cookien som en header.",
+      "signInTitle": "Logg inn i påloggingsproxyen din",
+      "signedIn": "Logget inn i påloggingsproxyen",
+      "signInNoCookie": "Serveren svarte uten en proxy-pålogging, så det var ingenting å lagre",
+      "signInFailed": "Kunne ikke logge inn i påloggingsproxyen"
     },
     "minutesAgo_one": "{{count}} minutt siden",
     "minutesAgo_other": "{{count}} minutter siden",
@@ -156,7 +162,7 @@
       "tlsUntrusted": "Serverens sertifikat er ikke stilt tillit til. Hvis dette er din egen server med et selvsignert sertifikat, slå på alternativet nedenfor.",
       "basicAuthRequired": "Noe foran serveren ber om brukernavn og passord. Fyll dem inn nedenfor.",
       "clientCertInvalid": "Klientsertifikatet eller passfrasen er ugyldig, eller serveren aksepterte det ikke.",
-      "proxyLogin": "En innloggingsside eller proxy svarte i stedet for Termix. Legg til de nødvendige headerne nedenfor, eller sjekk adressen.",
+      "proxyLogin": "En påloggingsside eller proxy svarte i stedet for Termix. Logg inn i den nedenfor, eller legg til de headerne den trenger, eller sjekk adressen.",
       "notTermix": "Det finnes ingen Termix-server på den adressen. Hvis den kjører under en sti, inkluder den, som https://example.com/termix.",
       "syncOff": "Den Termix-serveren har Sync-pluginet deaktivert. En administrator kan aktivere det under Plugins på serveren, og du kan prøve igjen.",
       "versionMismatch": "Den serveren kjører en eldre versjon av Termix. Oppdater den til 2.9 eller nyere for å koble den.",

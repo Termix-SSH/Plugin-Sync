@@ -140,7 +140,13 @@
       "noCert": "Tiada fail dipilih",
       "certPassphrase": "Frasa laluan",
       "allowInvalidCertificate": "Percayai sijil tandatangan sendiri",
-      "allowInvalidCertificateHint": "Hanya untuk pelayan anda sendiri, apabila sijilnya bukan daripada pihak berkuasa yang dikenali."
+      "allowInvalidCertificateHint": "Hanya untuk pelayan anda sendiri, apabila sijilnya bukan daripada pihak berkuasa yang dikenali.",
+      "signIn": "Log masuk ke pelayan log masuk",
+      "signInHint": "Untuk pelayan log masuk seperti Authelia atau Authentik. Membuka halaman log masuknya dan menyimpan kuki sebagai header.",
+      "signInTitle": "Log masuk ke pelayan log masuk anda",
+      "signedIn": "Berjaya log masuk ke pelayan log masuk",
+      "signInNoCookie": "Pelayan menjawab tanpa log masuk pelayan, jadi tiada apa yang perlu disimpan",
+      "signInFailed": "Gagal log masuk ke pelayan log masuk"
     },
     "minutesAgo_other": "{{count}} minit lalu",
     "hoursAgo_other": "{{count}} jam lalu",
@@ -152,7 +158,7 @@
       "tlsUntrusted": "Sijil pelayan tidak dipercayai. Jika ini adalah pelayan anda sendiri dengan sijil tandatangan sendiri, hidupkan pilihan di bawah.",
       "basicAuthRequired": "Sesuatu di hadapan pelayan meminta nama pengguna dan kata laluan. Masukkan maklumat tersebut di bawah.",
       "clientCertInvalid": "Sijil klien atau frasa lalunya tidak sah, atau pelayan tidak menerimanya.",
-      "proxyLogin": "Halaman log masuk atau proksi menjawab bukannya Termix. Tambahkan kepala yang diperlukan di bawah, atau semak alamat.",
+      "proxyLogin": "Halaman log masuk atau pelayan menjawab bukannya Termix. Log masuk ke bawah atau tambah header yang diperlukan, atau semak alamat.",
       "notTermix": "Tiada pelayan Termix di alamat tersebut. Jika ia berjalan di bawah laluan, sertakan laluan itu, seperti https://example.com/termix.",
       "syncOff": "Pelayan Termix tersebut mempunyai plugin Sync dimatikan. Admin boleh mengaktifkannya dalam Plugins pada pelayan, kemudian cuba lagi.",
       "versionMismatch": "Pelayan tersebut menjalankan versi Termix yang lebih lama. Kemaskini ke 2.9 atau lebih baru untuk menyambungkannya.",

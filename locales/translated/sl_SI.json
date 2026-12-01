@@ -143,7 +143,13 @@
       "noCert": "Ni izbrane datoteke",
       "certPassphrase": "Geslo",
       "allowInvalidCertificate": "Zaupaj samopodpisanemu potrdilu",
-      "allowInvalidCertificateHint": "Samo za vaš lastni strežnik, ko njegovo potrdilo ni od znanega izdajatelja."
+      "allowInvalidCertificateHint": "Samo za vaš lastni strežnik, ko njegovo potrdilo ni od znanega izdajatelja.",
+      "signIn": "Prijava v prijavnega posrednika",
+      "signInHint": "Za prijavnega posrednika, kot sta Authelia ali Authentik. Odpre njegovo prijavno stran in shrani piškotek kot glavo.",
+      "signInTitle": "Prijava v vašega prijavnega posrednika",
+      "signedIn": "Prijava v prijavnega posrednika je uspešna",
+      "signInNoCookie": "Strežnik je odgovoril brez prijave prek posrednika, zato ni bilo ničesar za shraniti.",
+      "signInFailed": "Prijava v prijavnega posrednika ni uspela"
     },
     "minutesAgo_one": "pred {{count}} minuto",
     "minutesAgo_two": "pred {{count}} minutama",
@@ -164,7 +170,7 @@
       "tlsUntrusted": "Potrdilo strežnika ni zaupanja vredno. Če je to vaš strežnik s samopodpisanim potrdilom, vklopite spodnjo možnost.",
       "basicAuthRequired": "Nekaj pred strežnikom zahteva uporabniško ime in geslo. Vnesite jih spodaj.",
       "clientCertInvalid": "Potrdilo odjemalca ali njegova geslena fraza nista veljavni ali pa ga strežnik ni sprejel.",
-      "proxyLogin": "Namesto Termix je odgovorila prijavna stran ali proxy. Dodajte spodaj potrebne glave ali preverite naslov.",
+      "proxyLogin": "Namesto Termixa je odgovorila prijavnica stran ali posrednik. Prijavite se vanjo spodaj ali dodajte potrebne glave, ali pa preverite naslov.",
       "notTermix": "Na tem naslovu ni strežnika Termix. Če deluje pod potjo, jo vključite, na primer https://example.com/termix.",
       "syncOff": "Na tem strežniku Termix je vtičnik Sinhronizacija onemogočen. Skrbnik ga lahko omogoči v razdelku Vtičniki na strežniku, nato pa poskusite znova.",
       "versionMismatch": "Ta strežnik uporablja starejšo različico Termix. Posodobite ga na različico 2.9 ali novejšo za povezavo.",

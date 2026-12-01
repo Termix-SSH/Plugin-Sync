@@ -142,7 +142,13 @@
       "noCert": "No s'ha triat cap fitxer",
       "certPassphrase": "Frase de pas",
       "allowInvalidCertificate": "Confia en un certificat autofirmat",
-      "allowInvalidCertificateHint": "Només per al teu propi servidor, quan el seu certificat no sigui d'una autoritat coneguda."
+      "allowInvalidCertificateHint": "Només per al teu propi servidor, quan el seu certificat no sigui d'una autoritat coneguda.",
+      "signIn": "Inicia sessió al proxy d'autenticació",
+      "signInHint": "Per a un proxy d'autenticació com Authelia o Authentik. Obre la pàgina d'inici de sessió i conserva la seva cookie com a capçalera.",
+      "signInTitle": "Inicia sessió al teu proxy d'autenticació",
+      "signedIn": "Sessió iniciada al proxy d'autenticació",
+      "signInNoCookie": "El servidor ha respost sense un inici de sessió del proxy, per la qual cosa no hi havia res per conservar",
+      "signInFailed": "No s'ha pogut iniciar sessió al proxy d'autenticació"
     },
     "minutesAgo_one": "Fa {{count}} minut",
     "minutesAgo_many": "Fa {{count}} minuts",
@@ -160,7 +166,7 @@
       "tlsUntrusted": "El certificat del servidor no és de confiança. Si es tracta del teu propi servidor amb un certificat autofirmat, activa l'opció de sota.",
       "basicAuthRequired": "Alguna cosa davant del servidor demana un nom d'usuari i una contrasenya. Introdueix-los a sota.",
       "clientCertInvalid": "El certificat del client o la seva frase de pas no són vàlids, o el servidor no els ha acceptat.",
-      "proxyLogin": "Una pàgina d'inici de sessió o un servidor intermediari ha respost en lloc de Termix. Afegeix els capçalers que necessita a sota o comprova l'adreça.",
+      "proxyLogin": "Una pàgina d'inici de sessió o un proxy ha respost en lloc de Termix. Inicia sessió a continuació o afegeix les capçaleres que necessita, o comprova l'adreça.",
       "notTermix": "No hi ha cap servidor Termix en aquesta adreça. Si s'executa en una ruta, inclou-la, com ara https://example.com/termix.",
       "syncOff": "Aquest servidor de Termix té el complement de sincronització desactivat. Un administrador pot activar-lo a la secció de complements del servidor i, a continuació, tornar-ho a provar.",
       "versionMismatch": "Aquest servidor executa una versió antiga de Termix. Actualitza'l a la 2.9 o superior per enllaçar-lo.",

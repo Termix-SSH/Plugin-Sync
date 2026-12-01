@@ -143,7 +143,13 @@
       "noCert": "Failas nepasirinktas",
       "certPassphrase": "Slaptafrasė",
       "allowInvalidCertificate": "Pasitikėti savarankiškai pasirašytu sertifikatu",
-      "allowInvalidCertificateHint": "Tik savo serveriui, kai jo sertifikatas nėra iš žinomo sertifikavimo centro."
+      "allowInvalidCertificateHint": "Tik savo serveriui, kai jo sertifikatas nėra iš žinomo sertifikavimo centro.",
+      "signIn": "Prisijunkite prie prisijungimo tarpinio serverio",
+      "signInHint": "Skirta prisijungimo tarpiniams serveriams, pvz., Authelia ar Authentik. Atidaro prisijungimo puslapį ir išsaugo slapuką kaip antraštę.",
+      "signInTitle": "Prisijunkite prie savo prisijungimo tarpinio serverio",
+      "signedIn": "Sėkmingai prisijungta prie prisijungimo tarpinio serverio",
+      "signInNoCookie": "Serveris atsakė be prisijungimo tarpinio serverio patvirtinimo, todėl nieko išsaugoti nebuvo",
+      "signInFailed": "Nepavyko prisijungti prie prisijungimo tarpinio serverio"
     },
     "minutesAgo_one": "Prieš {{count}} minutę",
     "minutesAgo_few": "Prieš {{count}} minutes",
@@ -164,7 +170,7 @@
       "tlsUntrusted": "Serverio sertifikatas nėra patikimas. Jei tai jūsų serveris su saviparašuotu sertifikatu, įjunkite žemiau esantį pasirinkimą.",
       "basicAuthRequired": "Kažkas prieš serverį prašo vartotojo vardo ir slaptažodžio. Įveskite juos žemiau.",
       "clientCertInvalid": "Kliento sertifikatas arba jo slaptažodis neteisingi, arba serveris jo nepriėmė.",
-      "proxyLogin": "Vietoj Termix atsakė prisijungimo puslapis ar tarpinis serveris. Žemiau pridėkite reikiamus antraštes arba patikrinkite adresą.",
+      "proxyLogin": "Vietoj Termix atsakė prisijungimo puslapis arba tarpinis serveris. Prisijunkite prie jo žemiau, pridėkite reikiamas antraštes arba patikrinkite adresą.",
       "notTermix": "Pateiktame adrese nėra Termix serverio. Jei jis veikia po keliu, įtraukite jį, pvz., https://example.com/termix.",
       "syncOff": "Termix serveryje išjungtas „Sync“ priedas. Administratorius gali jį įjungti serveryje skiltyje „Plugins“, tada bandykite dar kartą.",
       "versionMismatch": "Tame serveryje veikia senesnė Termix versija. Norėdami susieti, atnaujinkite ją į 2.9 arba naujesnę.",

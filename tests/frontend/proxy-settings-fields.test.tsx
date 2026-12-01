@@ -1,4 +1,10 @@
-import { cleanup, fireEvent, render, screen } from "@testing-library/react";
+import {
+  cleanup,
+  fireEvent,
+  render,
+  screen,
+  waitFor,
+} from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
 
 vi.mock("@termix-ssh/plugin-sdk/frontend", async (importOriginal) => ({
@@ -9,7 +15,10 @@ vi.mock("@termix-ssh/plugin-sdk/frontend", async (importOriginal) => ({
 const { ProxySettingsFields } =
   await import("../../src/frontend/sync/ProxySettingsFields");
 
-afterEach(cleanup);
+afterEach(() => {
+  cleanup();
+  delete (window as { electronAPI?: unknown }).electronAPI;
+});
 
 describe("ProxySettingsFields client certificate", () => {
   it("turns the certificate on and off", () => {
@@ -39,5 +48,71 @@ describe("ProxySettingsFields client certificate", () => {
       />,
     );
     expect(screen.getByText("me.pfx")).toBeTruthy();
+  });
+});
+
+describe("ProxySettingsFields login proxy sign in (#1957)", () => {
+  it("is hidden outside the desktop app", () => {
+    render(
+      <ProxySettingsFields
+        customHeaders={[]}
+        basicAuth={null}
+        clientCert={null}
+        onChange={() => {}}
+        serverUrl="https://t.example"
+      />,
+    );
+    expect(screen.queryByText("sync.proxy.signIn")).toBeNull();
+  });
+
+  it("puts the proxy's cookie in the headers in place of an old one", async () => {
+    const proxySignIn = vi.fn(async () => ({ cookie: "authelia_session=new" }));
+    (window as { electronAPI?: unknown }).electronAPI = { proxySignIn };
+    const onChange = vi.fn();
+    const onProxySignedIn = vi.fn();
+    render(
+      <ProxySettingsFields
+        customHeaders={[
+          { name: "cookie", value: "authelia_session=old" },
+          { name: "X-Key", value: "k" },
+        ]}
+        basicAuth={null}
+        clientCert={null}
+        onChange={onChange}
+        serverUrl=" https://t.example "
+        onProxySignedIn={onProxySignedIn}
+      />,
+    );
+    fireEvent.click(screen.getByText("sync.proxy.signIn"));
+    const headers = [
+      { name: "X-Key", value: "k" },
+      { name: "Cookie", value: "authelia_session=new" },
+    ];
+    await waitFor(() =>
+      expect(onChange).toHaveBeenCalledWith({ customHeaders: headers }),
+    );
+    expect(proxySignIn).toHaveBeenCalledWith(
+      "https://t.example",
+      "sync.proxy.signInTitle",
+    );
+    expect(onProxySignedIn).toHaveBeenCalledWith(headers);
+  });
+
+  it("changes nothing when the window is closed", async () => {
+    const proxySignIn = vi.fn(async () => ({ cancelled: true }));
+    (window as { electronAPI?: unknown }).electronAPI = { proxySignIn };
+    const onChange = vi.fn();
+    render(
+      <ProxySettingsFields
+        customHeaders={[]}
+        basicAuth={null}
+        clientCert={null}
+        onChange={onChange}
+        serverUrl="https://t.example"
+      />,
+    );
+    fireEvent.click(screen.getByText("sync.proxy.signIn"));
+    await waitFor(() => expect(proxySignIn).toHaveBeenCalled());
+    expect(onChange).not.toHaveBeenCalled();
   });
 });

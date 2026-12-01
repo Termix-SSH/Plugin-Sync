@@ -143,7 +143,13 @@
       "noCert": "Nie wybrano pliku",
       "certPassphrase": "Hasło",
       "allowInvalidCertificate": "Ufaj certyfikatowi samopodpisanemu",
-      "allowInvalidCertificateHint": "Tylko dla własnego serwera, gdy jego certyfikat nie pochodzi od zaufanej instytucji."
+      "allowInvalidCertificateHint": "Tylko dla własnego serwera, gdy jego certyfikat nie pochodzi od zaufanej instytucji.",
+      "signIn": "Zaloguj się do proxy logowania",
+      "signInHint": "Dla proxy logowania, takiego jak Authelia czy Authentik. Otwiera stronę logowania i zachowuje jego ciasteczko jako nagłówek.",
+      "signInTitle": "Zaloguj się do swojego proxy logowania",
+      "signedIn": "Zalogowano do proxy logowania",
+      "signInNoCookie": "Serwer odpowiedział bez zalogowania do proxy, więc nie było nic do zachowania",
+      "signInFailed": "Nie udało się zalogować do proxy logowania"
     },
     "minutesAgo_one": "{{count}} minutę temu",
     "minutesAgo_few": "{{count}} minuty temu",
@@ -164,7 +170,7 @@
       "tlsUntrusted": "Certyfikat serwera nie jest zaufany. Jeśli jest to Twój własny serwer z certyfikatem samopodpisany, włącz opcję poniżej.",
       "basicAuthRequired": "Coś przed serwerem wymaga podania nazwy użytkownika i hasła. Wpisz je poniżej.",
       "clientCertInvalid": "Certyfikat klienta lub jego fraza hasłowa są nieprawidłowe, lub serwer ich nie zaakceptował.",
-      "proxyLogin": "Zamiast Termix odpowiedziała strona logowania lub proxy. Dodaj wymagane nagłówki poniżej lub sprawdź adres.",
+      "proxyLogin": "Strona logowania lub proxy odpowiedziało zamiast Termix. Zaloguj się do niego poniżej lub dodaj wymagane nagłówki, albo sprawdź adres.",
       "notTermix": "Pod tym adresem nie ma serwera Termix. Jeśli działa pod ścieżką, podaj ją, np. https://example.com/termix.",
       "syncOff": "Serwer Termix ma włączone wtyczki synchronizacji. Administrator może je włączyć w ustawieniach wtyczek na serwerze, a następnie spróbować ponownie.",
       "versionMismatch": "Ten serwer uruchamia starszą wersję Termix. Zaktualizuj go do wersji 2.9 lub nowszej, aby połączyć.",

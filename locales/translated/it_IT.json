@@ -142,7 +142,13 @@
       "noCert": "Nessun file selezionato",
       "certPassphrase": "Frase segreta",
       "allowInvalidCertificate": "Fidati di un certificato autofirmato",
-      "allowInvalidCertificateHint": "Solo per il tuo server, quando il suo certificato non proviene da un'autorità nota."
+      "allowInvalidCertificateHint": "Solo per il tuo server, quando il suo certificato non proviene da un'autorità nota.",
+      "signIn": "Accedi al proxy di autenticazione",
+      "signInHint": "Per un proxy di autenticazione come Authelia o Authentik. Apre la pagina di accesso e mantiene il relativo cookie come intestazione.",
+      "signInTitle": "Accedi al tuo proxy di autenticazione",
+      "signedIn": "Accesso effettuato al proxy di autenticazione",
+      "signInNoCookie": "Il server ha risposto senza un accesso tramite proxy, quindi non c'era nulla da conservare",
+      "signInFailed": "Impossibile accedere al proxy di autenticazione"
     },
     "minutesAgo_one": "{{count}} minuto fa",
     "minutesAgo_many": "{{count}} minuti fa",
@@ -160,7 +166,7 @@
       "tlsUntrusted": "Il certificato del server non è attendibile. Se si tratta del tuo server con un certificato autofirmato, attiva l'opzione qui sotto.",
       "basicAuthRequired": "Qualcosa davanti al server richiede un nome utente e una password. Inseriscili qui sotto.",
       "clientCertInvalid": "Il certificato client o la sua passphrase non sono validi, oppure il server non li ha accettati.",
-      "proxyLogin": "Una pagina di accesso o un proxy ha risposto invece di Termix. Aggiungi le intestazioni richieste qui sotto o controlla l'indirizzo.",
+      "proxyLogin": "Una pagina di accesso o un proxy ha risposto invece di Termix. Accedici di seguito o aggiungi le intestazioni necessarie, oppure controlla l'indirizzo.",
       "notTermix": "Non è presente un server Termix a quell'indirizzo. Se è in esecuzione su un percorso, includilo, ad esempio https://example.com/termix.",
       "syncOff": "Il server Termix ha il plugin Sync disattivato. Un amministratore può attivarlo nella sezione Plugin sul server, quindi riprovare.",
       "versionMismatch": "Quel server esegue una versione precedente di Termix. Aggiornalo alla versione 2.9 o successiva per collegarlo.",

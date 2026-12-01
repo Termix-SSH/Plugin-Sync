@@ -141,7 +141,13 @@
       "noCert": "No file chosen",
       "certPassphrase": "Passphrase",
       "allowInvalidCertificate": "Trust a self-signed certificate",
-      "allowInvalidCertificateHint": "Only for your own server, when its certificate is not from a known authority."
+      "allowInvalidCertificateHint": "Only for your own server, when its certificate is not from a known authority.",
+      "signIn": "Sign in to the login proxy",
+      "signInHint": "For a login proxy like Authelia or Authentik. Opens its sign in page and keeps its cookie as a header.",
+      "signInTitle": "Sign in to your login proxy",
+      "signedIn": "Signed in to the login proxy",
+      "signInNoCookie": "The server answered without a proxy sign in, so there was nothing to keep",
+      "signInFailed": "Could not sign in to the login proxy"
     },
     "minutesAgo_one": "{{count}} minute ago",
     "minutesAgo_other": "{{count}} minutes ago",
@@ -156,7 +162,7 @@
       "tlsUntrusted": "The server certificate is not trusted. If this is your own server with a self-signed certificate, turn on the option below.",
       "basicAuthRequired": "Something in front of the server asks for a username and password. Enter them below.",
       "clientCertInvalid": "The client certificate or its passphrase is not valid, or the server did not accept it.",
-      "proxyLogin": "A login page or proxy answered instead of Termix. Add the headers it needs below, or check the address.",
+      "proxyLogin": "A login page or proxy answered instead of Termix. Sign in to it below or add the headers it needs, or check the address.",
       "notTermix": "There is no Termix server at that address. If it runs under a path, include it, like https://example.com/termix.",
       "syncOff": "That Termix server has the Sync plugin turned off. An admin can turn it on in Plugins on the server, then try again.",
       "versionMismatch": "That server runs an older Termix. Update it to 2.9 or newer to link.",

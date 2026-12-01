@@ -141,7 +141,13 @@
       "noCert": "Nincs fájl kiválasztva",
       "certPassphrase": "Jelszó",
       "allowInvalidCertificate": "Önaláírt tanúsítvány megbízása",
-      "allowInvalidCertificateHint": "Csak a saját szerveredhez, ha a tanúsítványa nem ismert hatóságtól származik."
+      "allowInvalidCertificateHint": "Csak a saját szerveredhez, ha a tanúsítványa nem ismert hatóságtól származik.",
+      "signIn": "Bejelentkezés a bejelentkezési proxyba",
+      "signInHint": "Authelia vagy Authentik típusú bejelentkezési proxykhoz. Megnyitja a bejelentkezési oldalt, és a cookie-t fejlécként tárolja.",
+      "signInTitle": "Bejelentkezés a bejelentkezési proxyba",
+      "signedIn": "Sikeres bejelentkezés a bejelentkezési proxyba",
+      "signInNoCookie": "A szerver válaszolt proxy bejelentkezés nélkül, így nem volt mit tárolni",
+      "signInFailed": "Nem sikerült bejelentkezni a bejelentkezési proxyba"
     },
     "minutesAgo_one": "{{count}} perce",
     "minutesAgo_other": "{{count}} perce",
@@ -156,7 +162,7 @@
       "tlsUntrusted": "A szerver tanúsítványa nem megbízható. Ha ez a saját szervered, és önállóan aláírt tanúsítványt használ, kapcsold be az alábbi lehetőséget.",
       "basicAuthRequired": "A szerver előtt lévő valami felhasználónevet és jelszót kér. Írd be őket lentebb.",
       "clientCertInvalid": "A kliens tanúsítvány vagy a jelszava érvénytelen, vagy a szerver nem fogadta el.",
-      "proxyLogin": "Bejelentkezési oldal vagy proxy válaszolt a Termix helyett. Add meg lentebb a szükséges fejléceket, vagy ellenőrizd a címet.",
+      "proxyLogin": "Egy bejelentkezési oldal vagy proxy válaszolt a Termix helyett. Jelentkezzen be alább, vagy adja hozzá a szükséges fejléceket, vagy ellenőrizze a címet.",
       "notTermix": "Nincs Termix szerver ezen a címen. Ha egy elérési úton fut, add meg azt is, például https://example.com/termix.",
       "syncOff": "A Termix-szerveren a Szinkronizálás bővítmény letiltva. Egy rendszergazda engedélyezheti a bővítményeket a szerveren, majd próbálja meg újra.",
       "versionMismatch": "Ez a szerver régebbi Termix verziót futtat. Frissítsd 2.9-es vagy újabb verzióra a kapcsolathoz.",

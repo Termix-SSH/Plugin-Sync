@@ -140,7 +140,13 @@
       "noCert": "未选择文件",
       "certPassphrase": "密码短语",
       "allowInvalidCertificate": "信任自签名证书",
-      "allowInvalidCertificateHint": "仅适用于您自己的服务器，且其证书不受已知机构信任时。"
+      "allowInvalidCertificateHint": "仅适用于您自己的服务器，且其证书不受已知机构信任时。",
+      "signIn": "登录到登录代理",
+      "signInHint": "适用于 Authelia 或 Authentik 等登录代理。将打开其登录页面，并将其 Cookie 保留为请求头。",
+      "signInTitle": "登录到您的登录代理",
+      "signedIn": "已登录到登录代理",
+      "signInNoCookie": "服务器响应中未包含代理登录信息，因此没有内容可保留",
+      "signInFailed": "无法登录到登录代理"
     },
     "minutesAgo_other": "{{count}} 分钟前",
     "hoursAgo_other": "{{count}} 小时前",
@@ -152,7 +158,7 @@
       "tlsUntrusted": "服务器证书不受信任。如果您使用的是带有自签名证书的自有服务器，请启用下方的选项。",
       "basicAuthRequired": "服务器前置组件要求输入用户名和密码。请在下方输入。",
       "clientCertInvalid": "客户端证书或其密码无效，或者服务器未接受该证书。",
-      "proxyLogin": "返回的是登录页面或代理响应，而非 Termix。请在下方添加所需的请求头，或检查地址是否正确。",
+      "proxyLogin": "返回的是登录页面或代理响应，而非 Termix。请在下方登录，或添加所需的请求头，或检查地址是否正确。",
       "notTermix": "该地址上没有 Termix 服务器。如果它运行在某个路径下，请包含该路径，例如 https://example.com/termix。",
       "syncOff": "该 Termix 服务器已关闭同步插件。管理员可以在服务器的“插件”设置中将其开启，然后重试。",
       "versionMismatch": "该服务器运行的是旧版 Termix。请将其更新至 2.9 或更高版本以进行关联。",

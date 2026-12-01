@@ -141,7 +141,13 @@
       "noCert": "Keine Datei ausgewählt",
       "certPassphrase": "Passphrase",
       "allowInvalidCertificate": "Selbstsigniertes Zertifikat vertrauen",
-      "allowInvalidCertificateHint": "Nur für Ihren eigenen Server, wenn dessen Zertifikat nicht von einer bekannten Stelle stammt."
+      "allowInvalidCertificateHint": "Nur für Ihren eigenen Server, wenn dessen Zertifikat nicht von einer bekannten Stelle stammt.",
+      "signIn": "Beim Login-Proxy anmelden",
+      "signInHint": "Für einen Login-Proxy wie Authelia oder Authentik. Öffnet die Anmeldeseite und speichert dessen Cookie als Header.",
+      "signInTitle": "Bei Ihrem Login-Proxy anmelden",
+      "signedIn": "Beim Login-Proxy angemeldet",
+      "signInNoCookie": "Der Server hat ohne eine Proxy-Anmeldung geantwortet, daher gab es nichts zu speichern.",
+      "signInFailed": "Anmeldung beim Login-Proxy fehlgeschlagen"
     },
     "minutesAgo_one": "Vor {{count}} Minute",
     "minutesAgo_other": "Vor {{count}} Minuten",
@@ -156,7 +162,7 @@
       "tlsUntrusted": "Das Serverzertifikat ist nicht vertrauenswürdig. Wenn dies Ihr eigener Server mit einem selbstsignierten Zertifikat ist, aktivieren Sie die Option unten.",
       "basicAuthRequired": "Ein System vor dem Server fordert einen Benutzernamen und ein Passwort an. Geben Sie diese unten ein.",
       "clientCertInvalid": "Das Clientzertifikat oder dessen Passphrase ist ungültig, oder der Server hat es nicht akzeptiert.",
-      "proxyLogin": "Eine Anmeldeseite oder ein Proxy hat geantwortet, anstatt Termix. Fügen Sie unten die benötigten Header hinzu oder überprüfen Sie die Adresse.",
+      "proxyLogin": "Eine Anmeldeseite oder ein Proxy hat anstelle von Termix geantwortet. Melden Sie sich unten an oder fügen Sie die benötigten Header hinzu, oder überprüfen Sie die Adresse.",
       "notTermix": "An dieser Adresse befindet sich kein Termix-Server. Wenn er unter einem Pfad läuft, fügen Sie diesen hinzu, z. B. https://example.com/termix.",
       "syncOff": "Bei diesem Termix-Server ist das Sync-Plugin deaktiviert. Ein Administrator kann es auf dem Server unter Plugins aktivieren. Versuchen Sie es dann erneut.",
       "versionMismatch": "Dieser Server läuft mit einer älteren Version von Termix. Aktualisieren Sie ihn auf Version 2.9 oder höher, um ihn zu verknüpfen.",

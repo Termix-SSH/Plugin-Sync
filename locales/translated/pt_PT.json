@@ -142,7 +142,13 @@
       "noCert": "Nenhum ficheiro escolhido",
       "certPassphrase": "Frase de passe",
       "allowInvalidCertificate": "Confiar num certificado auto-assinado",
-      "allowInvalidCertificateHint": "Apenas para o seu próprio servidor, quando o seu certificado não é de uma autoridade conhecida."
+      "allowInvalidCertificateHint": "Apenas para o seu próprio servidor, quando o seu certificado não é de uma autoridade conhecida.",
+      "signIn": "Iniciar sessão no proxy de autenticação",
+      "signInHint": "Para um proxy de autenticação como Authelia ou Authentik. Abre a página de início de sessão e mantém o cookie como um cabeçalho.",
+      "signInTitle": "Iniciar sessão no seu proxy de autenticação",
+      "signedIn": "Sessão iniciada no proxy de autenticação",
+      "signInNoCookie": "O servidor respondeu sem autenticação de proxy, por isso não houve nada para manter",
+      "signInFailed": "Não foi possível iniciar sessão no proxy de autenticação"
     },
     "minutesAgo_one": "{{count}} minuto atrás",
     "minutesAgo_many": "{{count}} minutos atrás",
@@ -160,7 +166,7 @@
       "tlsUntrusted": "O certificado do servidor não é confiável. Se este for o seu próprio servidor com um certificado autoassinado, ative a opção abaixo.",
       "basicAuthRequired": "Algo à frente do servidor pede um nome de utilizador e palavra-passe. Introduza-os abaixo.",
       "clientCertInvalid": "O certificado do cliente ou a sua frase de passe não é válido, ou o servidor não o aceitou.",
-      "proxyLogin": "Uma página de login ou proxy respondeu em vez do Termix. Adicione os cabeçalhos necessários abaixo ou verifique o endereço.",
+      "proxyLogin": "Uma página de início de sessão ou proxy respondeu em vez do Termix. Inicie sessão nele abaixo ou adicione os cabeçalhos necessários, ou verifique o endereço.",
       "notTermix": "Não há um servidor Termix nesse endereço. Se estiver a correr num caminho, inclua-o, como https://example.com/termix.",
       "syncOff": "Esse servidor Termix tem o plugin Sync desativado. Um administrador pode ativá-lo em Plugins no servidor e, em seguida, tentar novamente.",
       "versionMismatch": "Esse servidor executa uma versão mais antiga do Termix. Atualize-o para a versão 2.9 ou superior para ligar.",

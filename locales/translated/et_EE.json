@@ -141,7 +141,13 @@
       "noCert": "Faili ei valitud",
       "certPassphrase": "Parool",
       "allowInvalidCertificate": "Usalda isesertifitseeritud sertifikaati",
-      "allowInvalidCertificateHint": "Ainult oma serveri jaoks, kui selle sertifikaat ei ole tuntud sertifitseerimisasutuselt."
+      "allowInvalidCertificateHint": "Ainult oma serveri jaoks, kui selle sertifikaat ei ole tuntud sertifitseerimisasutuselt.",
+      "signIn": "Logi sisse logini proksesse",
+      "signInHint": "Loginiproksesse, nagu Authelia või Authentik. Avab selle sisselogimislehe ja salvestab selle küpsise päiseks.",
+      "signInTitle": "Logi sisse oma loginiproksesse",
+      "signedIn": "Oled loginiproksesse sisse loginud",
+      "signInNoCookie": "Server vastas ilma proksesse sisselogimiseta, seega ei olnud midagi salvestada",
+      "signInFailed": "Ei õnnestunud loginiproksesse sisse logida"
     },
     "minutesAgo_one": "{{count}} minut tagasi",
     "minutesAgo_other": "{{count}} minutit tagasi",
@@ -156,7 +162,7 @@
       "tlsUntrusted": "Serveri sertifikaati ei usaldata. Kui see on sinu enda server isesertifitseeritud sertifikaadiga, lülita sisse allolev valik.",
       "basicAuthRequired": "Midagi serveri ees küsib kasutajat ja parooli. Sisesta need allolevasse väljasse.",
       "clientCertInvalid": "Kliendi sertifikaat või selle parool ei kehti või server ei aktsepteerinud seda.",
-      "proxyLogin": "Termixi asemel vastas sisselogimisleht või proksy. Lisa allolevasse vajalikud päised või kontrolli aadressi.",
+      "proxyLogin": "Termixi asemel vastas sisselogimisleht või proksess. Logi sellele allpool sisse või lisa vajalikud päised või kontrolli aadressi.",
       "notTermix": "Sellel aadressil ei asu Termixi serverit. Kui see töötab teatud teel, sisalda see, näiteks https://example.com/termix.",
       "syncOff": "Sellel Termixi serveril on Sünkroonimine-pliinis lülitatud välja. Serveri haldaja saab selle sisse lülitada Plugins (Pliinisid) menüüs ja seejärel uuesti proovida.",
       "versionMismatch": "See server töötab vanema Termixi versiooniga. Uuenda see versioonile 2.9 või uuemale, et seostada.",

@@ -141,7 +141,13 @@
       "noCert": "Dosya seçilmedi",
       "certPassphrase": "Parola",
       "allowInvalidCertificate": "Kendi kendine imzalı bir sertifikaya güven",
-      "allowInvalidCertificateHint": "Sadece kendi sunucunuz için, sertifikası bilinen bir otoriteden değilse."
+      "allowInvalidCertificateHint": "Sadece kendi sunucunuz için, sertifikası bilinen bir otoriteden değilse.",
+      "signIn": "Giriş vekiline giriş yap",
+      "signInHint": "Authelia veya Authentik gibi bir giriş vekili için. Giriş sayfasını açar ve çerezini bir başlık olarak saklar.",
+      "signInTitle": "Giriş vekiline giriş yap",
+      "signedIn": "Giriş vekiline giriş yapıldı",
+      "signInNoCookie": "Sunucu, vekil girişi olmadan yanıt verdiği için saklanacak bir şey yoktu",
+      "signInFailed": "Giriş vekiline giriş yapılamadı"
     },
     "minutesAgo_one": "{{count}} dakika önce",
     "minutesAgo_other": "{{count}} dakika önce",
@@ -156,7 +162,7 @@
       "tlsUntrusted": "Sunucu sertifikası güvenilir değil. Bu kendi kendine imzalı bir sertifikaya sahip kendi sunucunuzsa, aşağıdaki seçeneği açın.",
       "basicAuthRequired": "Sunucunun önünde bir şey kullanıcı adı ve şifre istiyor. Bunları aşağıya girin.",
       "clientCertInvalid": "İstemci sertifikası veya parola geçersiz, ya da sunucu bunu kabul etmedi.",
-      "proxyLogin": "Termix yerine bir giriş sayfası veya proxy yanıt verdi. Gerekli başlıkları aşağıya ekleyin veya adresi kontrol edin.",
+      "proxyLogin": "Termix yerine bir giriş sayfası veya vekil yanıt verdi. Aşağıdan giriş yapın veya gerekli başlıkları ekleyin, ya da adresi kontrol edin.",
       "notTermix": "Bu adreste bir Termix sunucusu yok. Bir yol altında çalışıyorsa, https://example.com/termix gibi yolunu da ekleyin.",
       "syncOff": "Bu Termix sunucusunda Eşitleme eklentisi devre dışı bırakılmış. Bir yönetici, sunucudaki Eklentiler bölümünden bunu etkinleştirebilir, ardından tekrar deneyebilirsiniz.",
       "versionMismatch": "Bu sunucu daha eski bir Termix sürümü çalıştırıyor. Bağlamak için 2.9 veya daha yeni bir sürüme güncelleyin.",
