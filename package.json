@@ -54,10 +54,10 @@
     "@xterm/addon-fit": "^0.11.0",
     "@xterm/xterm": "^6.0.0",
     "lucide-react": "^1.77.0",
-    "ws": "^8.23.0"
+    "ws": "^8.23.1"
   },
   "overrides": {
     "glob@12": "^14.0.4",
-    "minimatch@10": "^11.0.5"
+    "minimatch@10": "^11.0.9"
   }
 }
