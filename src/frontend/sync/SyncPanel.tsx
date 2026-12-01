@@ -563,6 +563,7 @@ export function SyncPanel() {
           basicAuth={draft.basicAuth}
           clientCert={draft.clientCert}
           onChange={(next) => setProxyDraft({ ...draft, ...next })}
+          serverUrl={status.serverUrl ?? undefined}
         />
         <div className="flex items-center justify-between gap-3">
           <div className="flex flex-col gap-0.5">

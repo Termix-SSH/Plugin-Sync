@@ -2,6 +2,10 @@
 
 ## 1.3.2
 
+### Added
+
+- Sign in to a login proxy like Authelia or Authentik in front of the server, from the proxy settings. Its cookie is kept as a proxy header. Needs Termix 26.12.0
+
 ### Fixed
 
 - Linking again after a failed try forgot the proxy headers, so a server behind a login proxy sent its login page instead of answering

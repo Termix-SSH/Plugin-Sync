@@ -141,12 +141,13 @@ export function LinkServerDialog({
       .catch(() => {});
   }, [open, relogin]);
 
-  const handleCheck = async () => {
+  const handleCheck = async (override?: ServerTarget) => {
+    const current = override ?? target;
     setChecking(true);
     setProblem(null);
     setProblemKind(null);
     try {
-      const result = await probeServer(target);
+      const result = await probeServer(current);
       if (!result.ok) {
         setProblemKind(result.problem ?? null);
         setProblem(problemText(t, result.problem, result.message));
@@ -157,7 +158,7 @@ export function LinkServerDialog({
         ) {
           setShowAdvanced(true);
         }
-        if (result.problem === "basic_auth_required" && !target.basicAuth) {
+        if (result.problem === "basic_auth_required" && !current.basicAuth) {
           setTarget((current) => ({
             ...current,
             basicAuth: { username: "", password: "" },
@@ -359,6 +360,10 @@ export function LinkServerDialog({
               basicAuth={target.basicAuth ?? null}
               clientCert={target.clientCert ?? null}
               onChange={(next) => setTarget({ ...target, ...next })}
+              serverUrl={target.serverUrl}
+              onProxySignedIn={(customHeaders) =>
+                void handleCheck({ ...target, customHeaders })
+              }
             />
           )}
 

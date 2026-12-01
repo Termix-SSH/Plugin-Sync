@@ -1,7 +1,10 @@
 import { useTranslation } from "@termix-ssh/plugin-sdk/frontend";
-import { Plus, Trash2 } from "lucide-react";
+import { useState } from "react";
+import { LogIn, Plus, Trash2 } from "lucide-react";
+import { toast } from "sonner";
 import { Input, PasswordInput, Switch } from "@termix-ssh/plugin-sdk/ui";
 import type { SyncBasicAuth, SyncClientCert, SyncProxyHeader } from "./api";
+import { proxySignInBridge, withProxyCookie } from "./proxy-sign-in";
 
 function readFileAsBase64(file: File): Promise<string> {
   return new Promise((resolve, reject) => {
@@ -24,6 +27,35 @@ interface ProxySettingsFieldsProps {
     basicAuth?: SyncBasicAuth | null;
     clientCert?: SyncClientCert | null;
   }) => void;
+  /** The server, for signing in to a login proxy in front of it. */
+  serverUrl?: string;
+  /** Told the new headers after a proxy sign in. */
+  onProxySignedIn?: (customHeaders: SyncProxyHeader[]) => void;
+}
+
+/**
+ * Signs in to the login proxy in the desktop app and puts its cookie in the
+ * headers. Resolves with the new headers, or null when nothing changed.
+ */
+export async function signInToProxy(
+  serverUrl: string,
+  headers: SyncProxyHeader[],
+  t: (key: string) => string,
+): Promise<SyncProxyHeader[] | null> {
+  const signIn = proxySignInBridge();
+  if (!signIn || !serverUrl.trim()) return null;
+  const result = await signIn(serverUrl.trim(), t("sync.proxy.signInTitle"));
+  if (result.cancelled) return null;
+  if (result.error || result.cookie === undefined) {
+    toast.error(result.error ?? t("sync.proxy.signInFailed"));
+    return null;
+  }
+  if (!result.cookie) {
+    toast.info(t("sync.proxy.signInNoCookie"));
+    return null;
+  }
+  toast.success(t("sync.proxy.signedIn"));
+  return withProxyCookie(headers, result.cookie);
 }
 
 /**
@@ -36,8 +68,12 @@ export function ProxySettingsFields({
   basicAuth,
   clientCert,
   onChange,
+  serverUrl,
+  onProxySignedIn,
 }: ProxySettingsFieldsProps) {
   const { t } = useTranslation();
+  const [signingIn, setSigningIn] = useState(false);
+  const canSignIn = !!serverUrl?.trim() && !!proxySignInBridge();
 
   const setHeader = (index: number, patch: Partial<SyncProxyHeader>) => {
     onChange({
@@ -58,6 +94,29 @@ export function ProxySettingsFields({
             {t("sync.proxy.headersHint")}
           </span>
         </div>
+        {canSignIn && (
+          <button
+            type="button"
+            disabled={signingIn}
+            title={t("sync.proxy.signInHint")}
+            className="self-start flex items-center gap-1 text-[10px] font-bold uppercase tracking-widest text-accent-brand hover:underline disabled:opacity-50"
+            onClick={async () => {
+              setSigningIn(true);
+              try {
+                const next = await signInToProxy(serverUrl!, customHeaders, t);
+                if (next) {
+                  onChange({ customHeaders: next });
+                  onProxySignedIn?.(next);
+                }
+              } finally {
+                setSigningIn(false);
+              }
+            }}
+          >
+            <LogIn className="size-3" />
+            {t("sync.proxy.signIn")}
+          </button>
+        )}
         {customHeaders.map((header, index) => (
           <div key={index} className="flex items-center gap-2">
             <Input
